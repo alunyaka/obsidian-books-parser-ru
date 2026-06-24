@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-books-parser-ru",
+	"name": "Books Parser RU",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Поиск метаданных книг из российских и международных источников (Livelib, Litres, Open Library)",
+	"author": "alunyaka",
+	"authorUrl": "https://github.com/alunyaka",
+	"isDesktopOnly": true
+}
